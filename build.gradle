@@ -59,8 +59,8 @@ configurations {
 // TODO: remove this once elasticsearch-java 9.x starts consuming suitable version
 configurations.all {
     resolutionStrategy {
-        force 'tools.jackson.core:jackson-core:3.1.8'
-        force 'tools.jackson.core:jackson-databind:3.1.8'
+        force 'tools.jackson.core:jackson-core:3.1.9'
+        force 'tools.jackson.core:jackson-databind:3.1.9'
     }
 }
 
