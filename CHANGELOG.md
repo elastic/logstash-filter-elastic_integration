@@ -1,3 +1,6 @@
+## 9.6.2
+  - Update jackson dependency to 3.1.9 [#545](https://github.com/elastic/logstash-filter-elastic_integration/pull/545)
+
 ## 9.6.1
   - Sync up with Elasticsearch 9.6 branch to pull latest dependencies [#541](https://github.com/elastic/logstash-filter-elastic_integration/pull/541)
 
