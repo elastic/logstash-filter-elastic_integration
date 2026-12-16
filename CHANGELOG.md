@@ -1,3 +1,6 @@
+## 9.6.3
+  - Update jackson dependency to 3.1.10 [#550](https://github.com/elastic/logstash-filter-elastic_integration/pull/550)
+
 ## 9.6.2
   - Update jackson dependency to 3.1.9 [#545](https://github.com/elastic/logstash-filter-elastic_integration/pull/545)
 
